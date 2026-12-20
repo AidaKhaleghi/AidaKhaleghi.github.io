@@ -553,6 +553,14 @@ strong { font-weight: 600; }
 /* Publications */
 
 .pubs { display: grid; gap: .9rem; }
+.sub-title {
+  margin: 1.75rem 0 .75rem;
+  font-size: .75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--faint);
+}
 .pub {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -629,6 +637,8 @@ strong { font-weight: 600; }
   text-decoration: none;
 }
 .code-link svg { width: .95rem; height: .95rem; }
+
+.project.wide { grid-column: 1 / -1; }
 
 @media (max-width: 700px) { .projects { grid-template-columns: 1fr; } }
 

@@ -185,21 +185,20 @@
         </article>
 
         <article class="entry live">
-          <div class="entry-meta mono">Oct 2025 – present<br><span class="badge prep">manuscript in prep.</span></div>
+          <div class="entry-meta mono">Oct 2025 – present<br><span class="badge now">accepted · ICSPIS 2026</span></div>
           <div class="body">
             <div class="entry-head">
               <span class="logo"><img src="assets/logos/kgut.png" alt="" width="28" height="28"></span>
               <div>
-                <h3>Online unsupervised hybrid network for moving object segmentation</h3>
-                <p class="where">Kerman Graduate University of Technology · with Dr. Maryam Amoozegar</p>
+                <h3>LOFT: online unsupervised background subtraction</h3>
+                <p class="where">Kerman Graduate University of Advanced Technology · with Dr. Maryam Amoozegar</p>
               </div>
             </div>
             <ul>
-              <li>Extended <a href="https://doi.org/10.1016/j.knosys.2024.111765">IFISTA-ROTAB</a>, an online tensor-based moving object segmentation method, into a hybrid network.</li>
-              <li>Replaced the temporal and foreground updates with ConvLSTM and CNN modules, while keeping the recursive least squares (RLS) updates of the background factors.</li>
-              <li>Implemented and trained a fully online, unsupervised model with a redesigned, more informative loss function.</li>
+              <li>Developed LOFT, which builds on <a href="https://doi.org/10.1016/j.knosys.2024.111765">IFISTA-ROTAB</a> and combines a low-rank CP decomposition of the background with ConvLSTM and CNN modules for the temporal and foreground estimates.</li>
+              <li>Trained the model fully online, one frame at a time, without any labels.</li>
             </ul>
-            <p class="result"><span class="mono">result</span><span>F-measure improves by at least <strong>0.1</strong> over IFISTA-ROTAB on <a href="http://gti.ssr.upm.es/data/lasiesta_database.html">LASIESTA</a> and <a href="https://www.kaggle.com/datasets/maamri95/cdnet2014">CDNet2014</a>.</span></p>
+            <p class="result"><span class="mono">result</span><span>Best F-measure among five online methods on <a href="http://gti.ssr.upm.es/data/lasiesta_database.html">LASIESTA</a>. Accepted at ICSPIS 2026 (IEEE).</span></p>
             <figure class="figure">
               <svg viewBox="0 0 589 172" role="img" aria-labelledby="fig-title">
       <title id="fig-title">A video frame X shown as the sum of a low-rank background L and a sparse foreground S</title>
@@ -419,7 +418,7 @@
       <text class="fig-name" x="294.5" y="144" text-anchor="middle">L</text><text class="fig-label" x="294.5" y="162" text-anchor="middle">low-rank background</text>
       <text class="fig-name" x="505.5" y="144" text-anchor="middle">S</text><text class="fig-label" x="505.5" y="162" text-anchor="middle">sparse foreground</text>
     </svg>
-              <figcaption>A video frame (X) is split into a low-rank background (L) and a sparse foreground (S) that holds the moving objects. My hybrid network learns parts of this decomposition online, one frame at a time, without ground-truth masks.</figcaption>
+              <figcaption>A video frame (X) is split into a low-rank background (L) and a sparse foreground (S) that holds the moving objects. LOFT learns this decomposition online, one frame at a time, without ground-truth masks.</figcaption>
             </figure>
           </div>
         </article>
@@ -454,6 +453,14 @@
         <div class="pubs">
           <article class="pub">
             <div>
+              <h3>Online Unsupervised Background Subtraction via Low-Rank CP Decomposition with Deep Temporal and Foreground Estimation</h3>
+              <p class="authors"><strong>A. Khaleghi</strong>, M. Amoozegar, M. Shamsipoor, B. Minaei-Bidgoli</p>
+              <p class="venue">12th International Conference on Signal Processing and Intelligent Systems (ICSPIS), IEEE</p>
+            </div>
+            <div class="side"><span class="badge now">accepted</span><span class="year mono">2026</span></div>
+          </article>
+          <article class="pub">
+            <div>
               <h3>Universal Noise Augmentation (UNA): A Language-Agnostic Framework for Robust Multilingual Text Classification</h3>
               <p class="authors">A. Ghasemi, B. Minaei-Bidgoli, <strong>A. Khaleghi</strong></p>
               <p class="venue">Machine Learning with Applications</p>
@@ -461,13 +468,17 @@
             </div>
             <div class="side"><span class="badge review">under review</span><span class="year mono">2026</span></div>
           </article>
+        </div>
+
+        <h3 class="sub-title mono">posters</h3>
+        <div class="pubs">
           <article class="pub">
             <div>
-              <h3>Online Unsupervised Hybrid Network for Moving Object Segmentation in Videos</h3>
-              <p class="authors"><strong>A. Khaleghi</strong>, M. Amoozegar</p>
-              <p class="venue">Manuscript in preparation</p>
+              <h3>Which Widths Matter in an Autoencoder? Bottleneck Size, Intrinsic Dimension, and Seed Noise</h3>
+              <p class="authors">M. Shamsipoor, <strong>A. Khaleghi</strong></p>
+              <p class="venue">Winter Seminar Series (WSS), Sharif University of Technology</p>
             </div>
-            <div class="side"><span class="badge prep">in preparation</span><span class="year mono">2026</span></div>
+            <div class="side"><span class="badge prep">poster</span><span class="year mono">Dec 2026</span></div>
           </article>
         </div>
       </section>
@@ -480,6 +491,16 @@
           <span class="aside mono"><a href="https://github.com/AidaKhaleghi">github.com/AidaKhaleghi</a></span>
         </div>
         <div class="projects">
+          <article class="project wide">
+            <div class="kind mono">spatial omics</div>
+            <h3>Spatial transcriptomics of the human lymph node</h3>
+            <div class="metric"><b>34</b><span>cell types mapped onto the tissue with cell2location</span></div>
+            <p>End-to-end analysis of a 10x Visium lymph node section: QC, Leiden clustering, cell2location deconvolution from a single-cell reference, Moran's I and neighbourhood enrichment. It recovers eight tissue regions and five cellular niches, and shows that B- and T-cell compartments avoid each other (z = −24).</p>
+            <div class="foot">
+              <div class="tags"><span class="tag">10x Visium</span><span class="tag">Squidpy</span><span class="tag">cell2location</span><span class="tag">Scanpy</span></div>
+              <a class="code-link" href="https://github.com/AidaKhaleghi/lymph-node-spatial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Code</a>
+            </div>
+          </article>
           <article class="project">
             <div class="kind mono">computational biology</div>
             <h3>Double gene perturbation prediction benchmark</h3>
@@ -666,7 +687,7 @@
         <dl class="skills">
           <div><dt class="mono">machine learning</dt><dd><span>Deep learning</span><span>Generative models</span><span>Graph neural networks</span><span>Computer vision</span><span>NLP</span><span>Multi-modal representation learning</span></dd></div>
           <div><dt class="mono">programming</dt><dd><span>Python</span><span>C++</span><span>SQL</span></dd></div>
-          <div><dt class="mono">frameworks</dt><dd><span>PyTorch</span><span>PyTorch Geometric</span><span>Scanpy</span><span>AnnData</span><span>scikit-learn</span><span>TensorFlow/Keras</span><span>Hugging Face Transformers</span><span>MONAI</span><span>OpenCV</span><span>Ultralytics YOLO</span></dd></div>
+          <div><dt class="mono">frameworks</dt><dd><span>PyTorch</span><span>PyTorch Geometric</span><span>Scanpy</span><span>AnnData</span><span>Squidpy</span><span>cell2location</span><span>scikit-learn</span><span>TensorFlow/Keras</span><span>Hugging Face Transformers</span><span>MONAI</span><span>OpenCV</span><span>Ultralytics YOLO</span></dd></div>
           <div><dt class="mono">infrastructure</dt><dd><span>Linux</span><span>Git/GitHub</span><span>Docker</span><span>LaTeX</span></dd></div>
           <div><dt class="mono">languages</dt><dd><span>English (C1)</span><span>German (learning)</span><span>Persian (native)</span></dd></div>
         </dl>
@@ -700,7 +721,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <span>&copy; 2026 Aida Khaleghi</span>
-      <span class="mono">Last updated Nov 2026</span>
+      <span class="mono">Last updated Dec 2026</span>
     </div>
   </footer>
 
