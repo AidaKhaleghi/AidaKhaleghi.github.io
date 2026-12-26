@@ -77,7 +77,7 @@
 
           <div class="bio">
             <p>I build <strong>interpretable machine learning</strong> models for biomedical data. My M.Sc. thesis develops a deep unfolding network for <strong>anomaly detection in medical images</strong>.</p>
-            <p>For my PhD, I want to work on <strong>machine learning for computational biology</strong>, from <strong>single-cell and spatial omics</strong> to <strong>perturbation response</strong> and <strong>interpretable models of biological systems</strong>.</p>
+            <p>For my PhD, I want to work on <strong>machine learning for computational biology</strong>, from <strong>cancer genomics</strong> and <strong>biological networks</strong> to <strong>single-cell and spatial transcriptomics</strong>.</p>
           </div>
 
           <div class="callout">
@@ -135,19 +135,19 @@
         </div>
         <div class="interests">
           <div class="interest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3c0 6 10 6 10 12s-10 3-10 6M17 3c0 6-10 6-10 12s10 3 10 6"/><path d="M8.5 6.5h7M8.5 17.5h7"/></svg>
+            <h3>ML for cancer genomics</h3>
+            <p>Machine learning on genomic and molecular data to better understand cancer and how cells respond to perturbations.</p>
+          </div>
+          <div class="interest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.6 7.2 11 11M16.4 7.2 13 11M12 14.5V17M8 6h8"/><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="12.5" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+            <h3>Graph learning for biological networks</h3>
+            <p>Graph neural networks for interactions between genes, proteins, drugs and cells.</p>
+          </div>
+          <div class="interest">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.3"/><circle cx="12" cy="8" r="1.3"/><circle cx="16" cy="8" r="1.3"/><circle cx="8" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/><circle cx="16" cy="12" r="1.3" fill="currentColor"/><circle cx="8" cy="16" r="1.3"/><circle cx="12" cy="16" r="1.3" fill="currentColor"/><circle cx="16" cy="16" r="1.3"/></svg>
-            <h3>Single-cell &amp; spatial omics</h3>
-            <p>Machine learning for single-cell and spatially resolved data, linking gene expression to cell state and tissue context.</p>
-          </div>
-          <div class="interest">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></svg>
-            <h3>Perturbation response modeling</h3>
-            <p>Predicting how cells respond to genetic or chemical perturbations, including combinations never seen in training.</p>
-          </div>
-          <div class="interest">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 6.5v11L12 22l8-4.5v-11z"/><path d="M12 12 4 7.5M12 12l8-4.5M12 12v10"/></svg>
-            <h3>Foundation models for biology</h3>
-            <p>Large pretrained models of cells and tissues, and how to adapt them to new biological questions.</p>
+            <h3>Single-cell &amp; spatial transcriptomics</h3>
+            <p>Linking gene expression to cell state and tissue context, including foundation models of cells and tissues.</p>
           </div>
           <div class="interest">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 15c1.5-4 6.5-4 8 0"/><circle cx="12" cy="9" r="1.5"/></svg>
@@ -176,16 +176,17 @@
             </div>
             <p>Deep unfolding turns each iteration of an optimization algorithm into a layer of a neural network. The result keeps the structure, and so the interpretability, of the original solver while learning its parameters from data.</p>
             <ul>
-              <li>Developing an RPCA-based deep unfolding network that separates a medical image into normal structure and sparse anomalies.</li>
-              <li>Designing an architecture that combines convolutional and attention modules to unfold the RPCA optimization.</li>
-              <li>Implementing the method in PyTorch and evaluating it on medical imaging datasets such as BraTS (ongoing).</li>
+              <li>Developing deep unfolding architectures for unsupervised anomaly detection in brain MRI.</li>
+              <li>Unfolding Robust PCA (RPCA) into an interpretable network with convolutional and attention modules.</li>
+              <li>Formulating detection as a dual-domain inverse problem with exact data consistency.</li>
             </ul>
+            <p class="result"><span class="mono">result</span><span><strong>77.3</strong> pixel Average Precision and <strong>70.9</strong> best Dice score on BraTS2021 so far. Work is ongoing.</span></p>
             <div class="tags"><span class="tag">deep unfolding</span><span class="tag">robust PCA</span><span class="tag">anomaly detection</span><span class="tag">PyTorch</span></div>
           </div>
         </article>
 
         <article class="entry live">
-          <div class="entry-meta mono">Oct 2025 – present<br><span class="badge now">accepted · ICSPIS 2026</span></div>
+          <div class="entry-meta mono">Oct 2026 – Jan 2027<br><span class="badge now">accepted · ICSPIS 2026</span></div>
           <div class="body">
             <div class="entry-head">
               <span class="logo"><img src="assets/logos/kgut.png" alt="" width="28" height="28"></span>
@@ -195,10 +196,10 @@
               </div>
             </div>
             <ul>
-              <li>Developed LOFT, which builds on <a href="https://doi.org/10.1016/j.knosys.2024.111765">IFISTA-ROTAB</a> and combines a low-rank CP decomposition of the background with ConvLSTM and CNN modules for the temporal and foreground estimates.</li>
-              <li>Trained the model fully online, one frame at a time, without any labels.</li>
+              <li>Developed LOFT, an online, unsupervised background subtraction framework trained one frame at a time, without any labels.</li>
+              <li>Combined a low-rank ConvLSTM background model with a CNN that extracts the moving objects.</li>
             </ul>
-            <p class="result"><span class="mono">result</span><span>Best F-measure among five online methods on <a href="http://gti.ssr.upm.es/data/lasiesta_database.html">LASIESTA</a>. Accepted at ICSPIS 2026 (IEEE).</span></p>
+            <p class="result"><span class="mono">result</span><span>Best average F-measure among online subspace methods on <a href="http://gti.ssr.upm.es/data/lasiesta_database.html">LASIESTA</a>, running at 9.6 FPS on a CPU.</span></p>
             <figure class="figure">
               <svg viewBox="0 0 589 172" role="img" aria-labelledby="fig-title">
       <title id="fig-title">A video frame X shown as the sum of a low-rank background L and a sparse foreground S</title>
@@ -455,9 +456,9 @@
             <div>
               <h3>Online Unsupervised Background Subtraction via Low-Rank CP Decomposition with Deep Temporal and Foreground Estimation</h3>
               <p class="authors"><strong>A. Khaleghi</strong>, M. Amoozegar, M. Shamsipoor, B. Minaei-Bidgoli</p>
-              <p class="venue">12th International Conference on Signal Processing and Intelligent Systems (ICSPIS), IEEE</p>
+              <p class="venue">12th International Conference on Signal Processing and Intelligent Systems (ICSPIS), IEEE, Shahrood, Iran</p>
             </div>
-            <div class="side"><span class="badge now">accepted</span><span class="year mono">2026</span></div>
+            <div class="side"><span class="badge now">accepted</span><span class="year mono">Dec 2026</span></div>
           </article>
           <article class="pub">
             <div>
@@ -475,7 +476,7 @@
           <article class="pub">
             <div>
               <h3>Which Widths Matter in an Autoencoder? Bottleneck Size, Intrinsic Dimension, and Seed Noise</h3>
-              <p class="authors">M. Shamsipoor, <strong>A. Khaleghi</strong></p>
+              <p class="authors">M. Shamsipoor, <strong>A. Khaleghi</strong>, M. Eftekhari</p>
               <p class="venue">Winter Seminar Series (WSS), Sharif University of Technology</p>
             </div>
             <div class="side"><span class="badge prep">poster</span><span class="year mono">Dec 2026</span></div>
@@ -515,7 +516,7 @@
             <div class="kind mono">graph learning</div>
             <h3>Drug–drug interaction prediction with GNNs</h3>
             <div class="metric"><b>0.896</b><span>test Hits@20 on 500 drugs</span></div>
-            <p>Built a GraphSAGE link-prediction model with an MLP pair scorer and compared BCE and AUC objectives. Reached a test Hits@20 of 0.845 when scaled to 2,134 drugs without retuning.</p>
+            <p>Implemented GraphSAGE from scratch with an MLP pair scorer for link prediction, and compared BCE and AUC losses. Reached a test Hits@20 of 0.845 when scaled to 2,134 drugs without retuning.</p>
             <div class="foot">
               <div class="tags"><span class="tag">GraphSAGE</span><span class="tag">PyG</span><span class="tag">link prediction</span></div>
               <a class="code-link" href="https://github.com/AidaKhaleghi/Drug-Drug-Interaction_GNN"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Code</a>
@@ -525,7 +526,7 @@
             <div class="kind mono">medical imaging</div>
             <h3>Multi-task breast ultrasound analysis</h3>
             <div class="metric"><b>0.82</b><span>Dice · 0.84 ROC-AUC</span></div>
-            <p>Extended a MONAI U-Net for joint tumor segmentation and benign/malignant classification on BUS-BRA (1,875 images), evaluated on a held-out test set.</p>
+            <p>Extended a MONAI U-Net for joint tumor segmentation and benign/malignant classification on BUS-BRA (1,875 images), evaluated on 386 held-out images.</p>
             <div class="foot">
               <div class="tags"><span class="tag">MONAI</span><span class="tag">U-Net</span><span class="tag">multi-task</span></div>
               <a class="code-link" href="https://github.com/AidaKhaleghi/Breast_Tumor_Segmentation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Code</a>
@@ -654,14 +655,14 @@
             <h3 class="col-title">Awards &amp; honors</h3>
             <ul class="honors">
               <li>
-                <span class="year mono">2026</span>
-                <strong>Exceptional Talent Award, IUST</strong>
-                <p>Awarded to the top 5% of students in each faculty per year, based on GPA, teaching and research. Included a cash prize, an educational grant and research support.</p>
+                <span class="year mono">2023, 2026</span>
+                <strong>Exceptional Talent Award</strong>
+                <p>Received at both Shahid Bahonar University of Kerman and IUST. Awarded to the top 5% of students, with a cash prize and grants.</p>
               </li>
               <li>
                 <span class="year mono">2024</span>
                 <strong>M.Sc. admission via the Exceptional Talent track</strong>
-                <p>Admitted to IUST without an entrance exam based on outstanding academic performance.</p>
+                <p>Admitted to IUST without an entrance exam, with a full tuition waiver.</p>
               </li>
               <li>
                 <span class="year mono">2024</span>
@@ -671,7 +672,7 @@
               <li>
                 <span class="year mono">2020</span>
                 <strong>Top 1% in the National University Entrance Exam</strong>
-                <p>Among approximately 135,000 candidates in the Mathematics and Physics track.</p>
+                <p>Among about 135,000 candidates in the Mathematics and Physics track, with a full tuition waiver.</p>
               </li>
             </ul>
           </div>
@@ -685,11 +686,12 @@
           <h2 id="skills-title">Skills</h2>
         </div>
         <dl class="skills">
-          <div><dt class="mono">machine learning</dt><dd><span>Deep learning</span><span>Generative models</span><span>Graph neural networks</span><span>Computer vision</span><span>NLP</span><span>Multi-modal representation learning</span></dd></div>
-          <div><dt class="mono">programming</dt><dd><span>Python</span><span>C++</span><span>SQL</span></dd></div>
-          <div><dt class="mono">frameworks</dt><dd><span>PyTorch</span><span>PyTorch Geometric</span><span>Scanpy</span><span>AnnData</span><span>Squidpy</span><span>cell2location</span><span>scikit-learn</span><span>TensorFlow/Keras</span><span>Hugging Face Transformers</span><span>MONAI</span><span>OpenCV</span><span>Ultralytics YOLO</span></dd></div>
-          <div><dt class="mono">infrastructure</dt><dd><span>Linux</span><span>Git/GitHub</span><span>Docker</span><span>LaTeX</span></dd></div>
-          <div><dt class="mono">languages</dt><dd><span>English (C1)</span><span>German (learning)</span><span>Persian (native)</span></dd></div>
+          <div><dt class="mono">machine learning</dt><dd><span>Deep learning</span><span>Computer vision</span><span>Graph neural networks</span><span>Generative models</span><span>Foundation models</span><span>Anomaly detection</span><span>Self-supervised learning</span><span>NLP</span><span>PEFT</span></dd></div>
+          <div><dt class="mono">bioinformatics</dt><dd><span>Scanpy</span><span>Squidpy</span><span>AnnData</span><span>cell2location</span></dd></div>
+          <div><dt class="mono">frameworks</dt><dd><span>PyTorch</span><span>PyTorch Geometric</span><span>TensorFlow/Keras</span><span>scikit-learn</span><span>Hugging Face Transformers</span><span>MONAI</span><span>nnU-Net</span><span>OpenCV</span><span>Ultralytics YOLO</span><span>TensorRT</span></dd></div>
+          <div><dt class="mono">programming &amp; tools</dt><dd><span>Python</span><span>C++</span><span>SQL</span><span>Linux</span><span>Git/GitHub</span><span>Docker</span><span>Streamlit</span><span>LaTeX</span></dd></div>
+          <div><dt class="mono">online courses</dt><dd><span>Advanced Bioinformatics</span><span>Biomedical Data Analysis and Intelligent Image Processing</span></dd></div>
+          <div><dt class="mono">languages</dt><dd><span>English (C1)</span><span>Persian (native)</span></dd></div>
         </dl>
       </section>
 
